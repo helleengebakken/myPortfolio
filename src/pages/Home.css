@@ -1,0 +1,28 @@
+.homeBody {
+    height: 100%;
+    padding: 12px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.homePicture,
+.homeText {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    margin: 2px;
+    padding: 10px;
+}
+
+.homeText {
+    flex-direction: column;
+    text-align: center;
+}
+
+.picture {
+    width: 90%;
+    border-radius: 6px;
+}

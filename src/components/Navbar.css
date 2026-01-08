@@ -1,0 +1,21 @@
+.navbar {
+    width: 100%;
+    background-color: #E3E7D3;
+    padding: 20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: #25291C;
+    text-decoration: none;
+    font-size: larger;
+    letter-spacing: 0.05rem;
+    margin-right: 30px;
+}
+
+.nav-link.active {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}

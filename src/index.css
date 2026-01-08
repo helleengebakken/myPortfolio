@@ -1,0 +1,16 @@
+/* 
+beige E3E7D3
+silver BDC2BF
+grey olive 989C94
+charcoal brown 25291C
+vanilla custard E6E49F
+ */
+html,
+body,
+#root {
+  width: 100%;
+  height: 94vh;
+  font-family: 'Georgia', serif;
+  background-color: #E3E7D3;
+  ;
+}
